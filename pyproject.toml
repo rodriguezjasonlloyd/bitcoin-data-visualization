@@ -4,8 +4,11 @@ version = "0.1.0"
 description = "Data visualization final project"
 requires-python = ">=3.13"
 dependencies = [
-    "dash>=3.3.0",
-    "numpy>=2.3.5",
-    "pandas>=2.3.3",
-    "plotly>=6.5.0",
+  "dash>=3.3.0",
+  "numpy>=2.3.5",
+  "pandas>=2.3.3",
+  "plotly>=6.5.0",
 ]
+
+[tool.rumdl.MD013]
+line_length = 200
